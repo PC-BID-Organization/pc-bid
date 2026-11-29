@@ -26,7 +26,6 @@ Trường: **Đại học Công nghệ Thông tin - ĐHQG-HCM (UIT)**<br>
 10. [Quy trình Git của nhóm](#10-quy-trình-git-của-nhóm)
 11. [Giới hạn của bản mô phỏng](#11-giới-hạn-của-bản-mô-phỏng)
 12. [Kiểm tra chất lượng](#12-kiểm-tra-chất-lượng)
-13. [Thành viên nhóm & liên kết](#13-thành-viên-nhóm--liên-kết)
 
 ---
 
@@ -247,7 +246,7 @@ Muốn làm mới toàn bộ dữ liệu mô phỏng: DevTools → **Application
 
 ---
 
-## 8. Tài khoản demo & kịch bản trình diễn
+## 8. Tài khoản demo 
 
 Bốn tài khoản demo mang tên thành viên nhóm cùng hai tài khoản đội ngũ PCBid, đều có nút đăng nhập nhanh ở `login.html`. Mật khẩu chung: `123456` (đổi được trong mục Bảo mật).
 
@@ -259,18 +258,6 @@ Bốn tài khoản demo mang tên thành viên nhóm cùng hai tài khoản đ�
 | `seller@pcbid.vn` | Nguyễn Gia Huy (có sẵn phiên đăng bán) | 80.000.000 đ |
 | `inspector@pcbid.vn` | Trần Bảo Ngọc – **Kiểm định viên** (duyệt bài, xử lý báo cáo) | 0 đ |
 | `admin@pcbid.vn` | **Quản trị viên** (duyệt bài, ẩn / gỡ phiên, xử lý báo cáo) | 100.000.000 đ |
-
-**Kịch bản gợi ý (khoảng 5 phút):**
-1. Trang chủ: xem băng chuyền "Trực tiếp sàn đấu giá" cập nhật khi bot đặt giá.
-2. Đăng nhập `bidder1`, mở một phiên, đặt giá → số dư khả dụng trong menu avatar giảm đúng tiền cọc 10%.
-3. Bấm **"Kết thúc phiên ngay (demo)"** → đơn "Chờ thanh toán" xuất hiện kèm đồng hồ 1 phút.
-4. Chọn địa chỉ nhận hàng, thanh toán → người bán mẫu tự giao hàng sau vài giây → bấm "Đã nhận được hàng" → hoàn tất.
-5. Bấm **"Liên hệ người bán"**, gửi câu hỏi / ảnh / thẻ sản phẩm, xem người bán tự trả lời.
-6. Đăng nhập `seller`, đăng bán một linh kiện → bài ở trạng thái **"Chờ kiểm duyệt"**, đồng hồ chưa chạy. Bấm "Chuyển sang tài khoản Kiểm định viên" trên banner.
-7. Kiểm định viên bấm **"Yêu cầu bổ sung"** → đăng nhập lại `seller`, vào Quản lý đấu giá → Bán hàng, bấm **"Gửi bổ sung"** (tin nhắn hai bên hiện trong chat kèm thẻ vai trò "Kiểm định viên").
-8. Kiểm định viên **Duyệt** → `seller` bấm **"Gửi hàng kiểm định"**, bấm "Gần tôi" / tìm chi nhánh, chọn cách gửi → đăng nhập `inspector`, tab **Nhận hàng** → **Đã nhận hàng** → phiên chuyển "Chờ kiểm định"; bấm **"Bỏ qua chờ kiểm định (demo)"** → phiên mở đặt giá, đồng hồ bắt đầu chạy đủ thời hạn.
-9. Đăng nhập `bidder1`, bấm **"Báo cáo bài đăng"** / **"Báo cáo người bán"** → đăng nhập `admin`, tab **Báo cáo** → **Ẩn bài**, **Cảnh báo** hoặc **Xóa TK** → tab **Quản lý phiên** / **Tài khoản** để hiện lại / khôi phục.
-10. Chuyển ngôn ngữ sang **English / 日本語** bằng nút quả địa cầu.
 
 ---
 
