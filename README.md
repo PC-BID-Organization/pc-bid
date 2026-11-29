@@ -26,6 +26,7 @@ Trường: **Đại học Công nghệ Thông tin - ĐHQG-HCM (UIT)**<br>
 10. [Quy trình Git của nhóm](#10-quy-trình-git-của-nhóm)
 11. [Giới hạn của bản mô phỏng](#11-giới-hạn-của-bản-mô-phỏng)
 12. [Kiểm tra chất lượng](#12-kiểm-tra-chất-lượng)
+13. [Thành viên nhóm & liên kết](#13-thành-viên-nhóm--liên-kết)
 
 ---
 
@@ -331,3 +332,23 @@ Bốn tài khoản demo mang tên thành viên nhóm cùng hai tài khoản đ�
 - Màu cam chủ đạo `#c9450a` đạt tỉ lệ tương phản 4,8:1 trên nền trắng (chuẩn WCAG AA cho chữ thường là 4,5:1).
 - Ảnh sản phẩm được thu nhỏ về tối đa 1000px; logo và ảnh minh họa được nén theo kích thước hiển thị.
 - Điểm Performance phụ thuộc máy chủ: GitHub Pages có nén và lưu đệm tệp nên nhanh hơn khi chạy bằng `python -m http.server`.
+
+---
+
+## 13. Thành viên nhóm & liên kết
+
+**Nhóm 02** - IE104 - Internet & Công nghệ Web
+
+| Họ và tên | MSSV | Tỷ lệ đóng góp |
+| --- | --- | --- |
+| Nguyễn Gia Huy | 24520675 | 28% |
+| Nguyễn Hùng Phong | 24521339 | 28% |
+| Nguyễn Nhật Huy | 24520681 | 22% |
+| Huỳnh Nhật Minh | 24521056 | 22% |
+
+| Nội dung | Liên kết |
+| --- | --- |
+| Mã nguồn (GitHub) | <https://github.com/PC-BID-Organization/pc-bid> |
+| Bản chạy trực tuyến (GitHub Pages) | <https://pc-bid-organization.github.io/pc-bid/> |
+| Lịch sử Pull Request | <https://github.com/PC-BID-Organization/pc-bid/pulls?q=is%3Apr> |
+
