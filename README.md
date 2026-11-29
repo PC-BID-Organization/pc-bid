@@ -335,20 +335,3 @@ Bốn tài khoản demo mang tên thành viên nhóm cùng hai tài khoản đ�
 
 ---
 
-## 13. Thành viên nhóm & liên kết
-
-**Nhóm 02** - IE104 - Internet & Công nghệ Web
-
-| Họ và tên | MSSV | Tỷ lệ đóng góp |
-| --- | --- | --- |
-| Nguyễn Gia Huy | 24520675 | 28% |
-| Nguyễn Hùng Phong | 24521339 | 28% |
-| Nguyễn Nhật Huy | 24520681 | 22% |
-| Huỳnh Nhật Minh | 24521056 | 22% |
-
-| Nội dung | Liên kết |
-| --- | --- |
-| Mã nguồn (GitHub) | <https://github.com/PC-BID-Organization/pc-bid> |
-| Bản chạy trực tuyến (GitHub Pages) | <https://pc-bid-organization.github.io/pc-bid/> |
-| Lịch sử Pull Request | <https://github.com/PC-BID-Organization/pc-bid/pulls?q=is%3Apr> |
-
